@@ -169,6 +169,12 @@ section#check{padding:40px 0}
 /* Brand accents */
 .tag::before{content:"";display:inline-block;width:7px;height:7px;margin-inline-end:8px;background:var(--brass);transform:rotate(45deg)}
 .btn{border-radius:6px;transition:filter .2s}.btn:hover{filter:brightness(1.1)}
+/* Symmetric team and large studio frame */
+#team .w,#sectors .w{text-align:center}#team .g,#sectors .g{text-align:start}
+#team .g{grid-template-columns:1fr;max-width:860px;margin-inline:auto}
+@media(min-width:641px){#team .c{display:grid;grid-template-columns:88px 1fr;column-gap:20px;align-content:center;padding:22px 26px}#team .role{grid-row:span 2;align-self:center;justify-self:stretch;text-align:center;margin:0;padding-block:8px}#team .c p{margin-top:6px}}
+@media(min-width:981px){#sectors .g{grid-template-columns:repeat(6,1fr);gap:12px}#sectors .pic{grid-column:1/-1;grid-row:auto;max-width:900px;justify-self:center;margin-bottom:8px}#sectors .c{grid-column:span 2}#sectors .c:nth-child(5){grid-column:2/span 2}}
+@media(max-width:640px){#sectors .pic{aspect-ratio:4/3}}
 </style>
 </head><body><svg width="0" height="0" style="position:absolute" aria-hidden="true">
 <symbol id="mx" viewBox="608.4 171.5 118.6 18.5"><g transform="translate(144.05 37.75) scale(0.78)"><path d="M 595.648438 174.621094 L 601.917969 174.621094 L 610.183594 190.011719 L 607.191406 194.855469 L 604.058594 194.855469 L 595.648438 178.328125 Z M 595.648438 174.621094 " fill="var(--li)"/><path d="M 609.472656 186.734375 L 616.738281 174.621094 L 623.007812 174.621094 L 612.035156 192.71875 Z M 609.472656 186.734375 " fill="var(--lt)"/><path d="M 609.328125 171.773438 L 613.175781 176.472656 L 609.328125 181.175781 L 605.480469 176.472656 Z M 609.328125 171.773438 " fill="var(--lb)"/></g><path d="M 0.675781 0 L 3.980469 0 L 3.980469 -9.226562 L 4.019531 -9.226562 L 6.839844 0 L 9.402344 0 L 12.238281 -9.191406 L 12.277344 -9.191406 L 12.277344 0 L 15.644531 0 L 15.644531 -13.476562 L 10.902344 -13.476562 L 8.164062 -4.824219 L 8.128906 -4.824219 L 5.355469 -13.476562 L 0.675781 -13.476562 Z M 0.675781 0 " transform="translate(636.349648 189.740212)" fill="var(--li)"/><path d="M 0.101562 0 L 3.578125 0 L 4.449219 -2.726562 L 9.15625 -2.726562 L 10.003906 0 L 13.601562 0 L 9.042969 -13.476562 L 4.667969 -13.476562 Z M 5.28125 -5.347656 L 6.820312 -10.171875 L 6.839844 -10.171875 L 8.339844 -5.347656 Z M 5.28125 -5.347656 " transform="translate(655.662509 189.740212)" fill="var(--li)"/><path d="M -0.109375 0 L 3.644531 0 L 6.40625 -4.484375 L 9.183594 0 L 12.988281 0 L 8.367188 -7.03125 L 12.695312 -13.476562 L 9.015625 -13.476562 L 6.472656 -9.375 L 3.917969 -13.476562 L 0.183594 -13.476562 L 4.511719 -7.03125 Z M -0.109375 0 " transform="translate(672.37552 189.740212)" fill="var(--li)"/><path d="M 3.925781 -13.476562 L 0.273438 -13.476562 L 4.824219 0 L 9.164062 0 L 13.714844 -13.476562 L 10.0625 -13.476562 L 7.03125 -3.605469 L 6.957031 -3.605469 Z M 3.925781 -13.476562 " transform="translate(688.25548 189.740212)" fill="var(--li)"/><path d="M 4.046875 -13.476562 L 0.675781 -13.476562 L 0.675781 0 L 4.046875 0 Z M 4.046875 -13.476562 " transform="translate(705.243122 189.740212)" fill="var(--li)"/><path d="M 0.101562 0 L 3.578125 0 L 4.449219 -2.726562 L 9.15625 -2.726562 L 10.003906 0 L 13.601562 0 L 9.042969 -13.476562 L 4.667969 -13.476562 Z M 5.28125 -5.347656 L 6.820312 -10.171875 L 6.839844 -10.171875 L 8.339844 -5.347656 Z M 5.28125 -5.347656 " transform="translate(712.957355 189.740212)" fill="var(--li)"/></symbol></svg>
@@ -178,7 +184,7 @@ section#check{padding:40px 0}
 <div class="w bar"><a href="#top" draggable="false"><svg draggable="false" class="logo" viewBox="0 0 118.6 18.5" role="img" aria-label="MAXVIA"><use href="#mx"/></svg></a><nav><a href="#why"><span class="en">Why us</span><span class="ar">لماذا نحن</span></a><a href="#sectors"><span class="en">Sectors</span><span class="ar">القطاعات</span></a><a href="#team"><span class="en">Team</span><span class="ar">الفريق</span></a><a href="#contact"><span class="en">Contact</span><span class="ar">تواصل</span></a></nav>
 <div class="tools"><button id="lg" aria-label="Language / اللغة">عربي</button><button id="th" aria-label="Dark mode / الوضع الداكن"><svg viewBox="0 0 24 24"><path class="moon" d="M20 15A9 9 0 019 4a8.5 8.5 0 1011 11z"/><path class="sun" d="M12 7l5 5-5 5-5-5zM12 1v3M12 20v3M1 12h3M20 12h3"/></svg></button></div></div></header>
 <main id="top">
-<div class="hero" style="--p:url('https://images.pexels.com/photos/32074907/pexels-photo-32074907.jpeg?auto=compress&cs=tinysrgb&w=1800')">
+<div class="hero" style="--p:url('https://images.pexels.com/photos/3183151/pexels-photo-3183151.jpeg?auto=compress&cs=tinysrgb&w=1600')">
 <div class="w"><span class="tag"><span class="en">MAXVIA — Institutional Development Partner</span><span class="ar">MAXVIA — شريك التطوير المؤسسي</span></span>
 <h1><span class="en"><span class="ln">You already have a lot.</span><span class="ln">Let’s make it count.</span></span><span class="ar"><span class="ln">مؤسستكم لديها الكثير.</span><span class="ln">خلونا نستفيد منه.</span></span></h1>
 <p class="lead"><span class="en"><span class="ln">The development partner for business education.</span><span class="ln">We help your institution stand out and give students real experience.</span></span><span class="ar"><span class="ln">شريك التطوير لمؤسسات تعليم البيزنس.</span><span class="ln">نساعد في ظهور أقوى للمؤسسة، وخبرة حقيقية للطلاب.</span></span></p>
@@ -195,7 +201,7 @@ section#check{padding:40px 0}
 <h2><span class="en">Grow on every front, with what you already have</span><span class="ar">طوّروا مؤسستكم في كل اتجاه، بإمكانياتكم الحالية</span></h2>
 <p class="sub"><span class="en">MAXVIA develops your institution and your students at the same time.</span><span class="ar">MAXVIA تطوّر مؤسستكم وطلابكم في نفس الوقت.</span></p>
 
-<div class="hub" style="--p:url('https://images.pexels.com/photos/356065/pexels-photo-356065.jpeg?auto=compress&cs=tinysrgb&w=1600')">
+<div class="hub" style="--p:url('https://images.pexels.com/photos/36834057/pexels-photo-36834057/free-photo-of-modern-empty-lecture-hall-with-blue-seats.jpeg?auto=compress&cs=tinysrgb&w=1600')">
 <div class="sw"><button type="button" aria-pressed="true" aria-controls="pI"><span class="en">Institution return</span><span class="ar">عائد المؤسسة</span></button><button type="button" aria-pressed="false" aria-controls="pS"><span class="en">Student return</span><span class="ar">عائد الطالب</span></button></div>
 
 <div class="pane on" id="pI">
@@ -252,7 +258,7 @@ section#check{padding:40px 0}
 <h2><span class="en">Everything under one partner</span><span class="ar">كل المجالات مع شريك واحد</span></h2>
 <p class="sub"><span class="en">Choose what matches your priorities.</span><span class="ar">اختاروا ما يناسب أولوياتكم.</span></p>
 <div class="g">
-<div class="pic" style="--p:url('https://images.pexels.com/photos/29877910/pexels-photo-29877910.jpeg?auto=compress&cs=tinysrgb&w=900')"></div>
+<div class="pic" style="--p:url('https://images.pexels.com/photos/29043650/pexels-photo-29043650.jpeg?auto=compress&cs=tinysrgb&w=1600')"></div>
 <div class="c"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4"/></svg>
 <h3><span class="en">Student development</span><span class="ar">تنمية الطلاب</span></h3>
 <p><span class="en">Talent discovery, mentoring, leadership and internships.</span><span class="ar">اكتشاف المواهب والإرشاد والقيادة والتدريب.</span></p></div>
@@ -324,7 +330,7 @@ section#check{padding:40px 0}
 <li hidden><span class="en">Ideas developed into presentable ventures</span><span class="ar">أفكار تتطور لمشروعات قابلة للعرض</span></li>
 <li hidden><span class="en">One plan, one partner, one report</span><span class="ar">خطة واحدة وشريك واحد وتقرير واحد</span></li></ul>
 <div class="acts"><button type="button" class="btn gold" id="send"><span class="en">Send to MAXVIA</span><span class="ar">أرسلوا إلى MAXVIA</span></button><button type="button" class="btn alt2" id="again"><span class="en">Start again</span><span class="ar">ابدأوا من جديد</span></button></div></div></div></div></section>
-<div class="hero" id="contact" style="--p:url('https://images.pexels.com/photos/7643998/pexels-photo-7643998.jpeg?auto=compress&cs=tinysrgb&w=1600')">
+<div class="hero" id="contact" style="--p:url('https://images.pexels.com/photos/3182774/pexels-photo-3182774.jpeg?auto=compress&cs=tinysrgb&w=1600')">
 <div class="w">
 <h2><span class="en">Let’s meet around the table</span><span class="ar">دعونا نلتقي على طاولة الاجتماعات</span></h2>
 <p><span class="en">Book a time that suits you. We’ll listen to your priorities and discuss the first step together.</span><span class="ar">احجزوا موعدًا يناسبكم، نسمع أولوياتكم ونتناقش معًا في أول خطوة.</span></p>
